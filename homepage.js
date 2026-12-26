@@ -114,3 +114,21 @@
     box.style.display = 'none';
   }, 8000);
 })();
+
+/* obfuscated emails: assemble the address at runtime so scrapers can't harvest it */
+(function () {
+  var at = String.fromCharCode(64);
+  var parts = [
+    ['mt', 'xie', 'tju.edu.cn'],
+    ['xie', 'manting', 'lsec.cc.ac.cn']
+  ];
+  document.querySelectorAll('.obf-email').forEach(function (el) {
+    var p = parts[+el.getAttribute('data-e')];
+    if (!p) return;
+    var addr = p[0] + p[1] + at + p[2];
+    var a = document.createElement('a');
+    a.setAttribute('href', 'mail' + 'to:' + addr);
+    a.textContent = addr;
+    el.parentNode.replaceChild(a, el);
+  });
+})();

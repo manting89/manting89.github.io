@@ -387,6 +387,13 @@ h3.sub:first-child { margin-top: 0; }
 .grant .years { font-family: var(--mono); font-size: 13px; color: var(--gold); }
 .grant .g-title { font-weight: 600; color: var(--navy-deep); font-size: 15px; margin-bottom: 4px; }
 .grant .g-meta { font-size: 13.5px; color: var(--muted); }
+.role-pi {
+  display: inline-block;
+  font-size: 12px; font-weight: 700; letter-spacing: .03em;
+  padding: 2px 10px; border-radius: 999px;
+  background: var(--gold-soft); color: #8a6526;
+  vertical-align: baseline; white-space: nowrap;
+}
 
 /* ---------- teaching ---------- */
 .course {
@@ -602,6 +609,7 @@ html[data-theme="dark"] .btn.primary { background: #1d3355; border-color: #1d335
 html[data-theme="dark"] .btn.primary:hover { background: #254370; }
 html[data-theme="dark"] .linkchip:hover { background: #8fb6e8; border-color: #8fb6e8; color: #0f141d; }
 html[data-theme="dark"] .badge.gold { color: #d8b878; }
+html[data-theme="dark"] .role-pi { color: #e6c280; }
 html[data-theme="dark"] .person:hover .av { color: #d8b878; }
 html[data-theme="dark"] .tl-item:hover { background: rgba(143,182,232,.06); }
 html[data-theme="dark"] .hero-meta a { border-bottom-color: rgba(143,182,232,.4); }
